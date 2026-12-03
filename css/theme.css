@@ -297,3 +297,38 @@ main .event-date a:hover {
     color: var(--accent);
     text-decoration: underline;
 }
+
+/* Home: icons and text aligned; photo centred above them (colours unchanged) */
+.contact-links {
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.contact-links p {
+    margin: 6px 0;
+}
+.contact-links a {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+.contact-links i {
+    width: 1.3em;
+    flex-shrink: 0;
+    text-align: center;
+    margin-right: 0.6em;
+}
+.intro_container {
+    align-items: start;
+}
+.intro_container .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1.25rem;
+}
+.intro_container .left .profile-image,
+section.d-md-none > .profile-image {
+    display: block;
+    margin: 0 auto 1rem auto;
+}
