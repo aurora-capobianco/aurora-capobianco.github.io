@@ -1,0 +1,293 @@
+/* Site-wide theme: one navy accent (same as the CV), Lato for UI text.
+   Loaded after styles.css, so these rules override the older ones. */
+:root {
+    --accent: #1F4E79;
+    --accent-soft: #e8eef5;
+    --muted: #5a5a5a;
+    --ui-font: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Wider content card */
+main {
+    max-width: 900px;
+}
+
+/* Links inside the content: navy, underline on hover */
+main a,
+main a:link,
+main a:visited {
+    color: var(--accent);
+    text-decoration: none;
+}
+main a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+main .contact-links a,
+main .contact-links a:link,
+main .contact-links a:visited {
+    color: #222;
+}
+main .contact-links a:hover {
+    color: var(--accent);
+}
+.intro p {
+    margin-bottom: 0.8rem;
+}
+main u {
+    text-decoration: none;
+}
+
+/* Page and section titles: same look on every page */
+.page-title {
+    font-family: var(--ui-font);
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: var(--accent);
+    margin: 0 0 0.25rem 0;
+}
+.section-title {
+    font-family: var(--ui-font);
+    font-weight: 700;
+    font-size: 1.35rem;
+    color: var(--accent);
+    margin: 1.5rem 0 0.25rem 0;
+}
+main hr {
+    border-color: var(--accent);
+    opacity: 0.35;
+}
+
+/* Navigation: Lato, navy highlight for the current page */
+.main-nav li a {
+    font-family: var(--ui-font);
+    font-size: 18px;
+    color: #222;
+}
+.main-nav li a.active {
+    color: var(--accent);
+    font-weight: 700;
+    box-shadow: inset 0 -3px 0 var(--accent);
+    border-radius: 0;
+}
+
+/* Dates and tags */
+.published-date,
+.event-date,
+.event-footer li,
+.blog-footer li {
+    font-family: var(--ui-font);
+    color: var(--muted);
+    letter-spacing: 0.04em;
+}
+.blog-tags a,
+.event-tags a {
+    font-family: var(--ui-font);
+    color: var(--accent) !important;
+    border: 1px solid var(--accent) !important;
+    border-radius: 4px;
+    padding: 0 0.6rem !important;
+}
+.blog-tags a:hover,
+.event-tags a:hover {
+    background-color: var(--accent-soft);
+    text-decoration: none;
+}
+
+/* Subtitle under the logo in the banner (replaces the line cut from the logo image) */
+.logo {
+    height: 224px;
+}
+.logo-subtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-family: 'Alegreya SC', Georgia, serif;
+    font-weight: 500;
+    font-size: 26px;
+    letter-spacing: 0.06em;
+    color: #fff;
+    margin: 6px 0 0 0;
+    white-space: nowrap;
+    line-height: 1;
+}
+.logo-subtitle::before,
+.logo-subtitle::after {
+    content: "";
+    flex: 0 0 56px;
+    height: 3px;
+    background-color: #fff;
+}
+.logo-subtitle.small {
+    font-size: 10px;
+    gap: 6px;
+    margin-top: 3px;
+}
+.logo-subtitle.small::before,
+.logo-subtitle.small::after {
+    flex-basis: 18px;
+    height: 1px;
+}
+
+/* Footer: darker overlay so the text is readable on the nebula */
+footer {
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.45);
+    font-family: var(--ui-font);
+    font-size: 15px;
+    align-items: center;
+}
+footer p {
+    margin: 0;
+    height: auto;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* Buttons */
+.btn-accent,
+main a.btn-accent,
+main a.btn-accent:link,
+main a.btn-accent:visited {
+    display: inline-block;
+    font-family: var(--ui-font);
+    background-color: var(--accent);
+    color: #fff !important;
+    padding: 0.5rem 1.1rem;
+    border-radius: 6px;
+    text-decoration: none !important;
+}
+.btn-accent:hover,
+main a.btn-accent:hover {
+    background-color: #163a5b;
+    color: #fff;
+}
+
+/* Master's thesis preview on the Projects page */
+.thesis-preview {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    margin: 1.5rem 0 0.5rem 0;
+    flex-wrap: wrap;
+}
+.thesis-preview img {
+    width: 150px;
+    height: auto;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Publications page */
+.pub-links {
+    font-family: var(--ui-font);
+    margin: 0.5rem 0 1rem 0;
+}
+.pub-links a {
+    margin-right: 1.25rem;
+}
+.pub-list {
+    list-style: none;
+    padding-left: 0;
+}
+.pub-list li {
+    margin-bottom: 1rem;
+}
+.pub-title {
+    font-weight: 700;
+}
+.pub-meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+.pub-status {
+    display: inline-block;
+    font-family: var(--ui-font);
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background-color: var(--accent-soft);
+    border-radius: 4px;
+    padding: 0 0.45rem;
+    margin-left: 0.25rem;
+}
+
+/* News page: grid of tiles (4 columns on wide screens) */
+main.news-main {
+    max-width: 1240px;
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+@media (max-width: 1100px) {
+    .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+    .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+    .news-grid { grid-template-columns: 1fr; }
+}
+.news-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f5f8;
+    border-top: 4px solid var(--accent);
+    overflow: hidden;
+}
+.news-card-body {
+    padding: 0.8rem 0.9rem 0.9rem 0.9rem;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+}
+.news-date {
+    font-family: var(--ui-font);
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.news-cat {
+    font-family: var(--ui-font);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+}
+.news-title {
+    font-family: var(--ui-font);
+    font-weight: 700;
+    font-size: 1.02rem;
+    line-height: 1.3;
+    color: var(--accent);
+    margin: 0 0 0.45rem 0;
+}
+.news-teaser {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #333;
+    margin: 0 0 0.6rem 0;
+    flex: 1 1 auto;
+}
+.news-links {
+    font-family: var(--ui-font);
+    font-size: 0.78rem;
+    line-height: 1.6;
+}
+.news-links a + a::before {
+    content: "\00B7";
+    color: var(--muted);
+    margin: 0 0.35rem;
+    display: inline-block;
+}
+.news-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    object-fit: cover;
+}

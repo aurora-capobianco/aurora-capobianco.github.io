@@ -6,6 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aurora Capobianco - Astrophysicist</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Alegreya+SC:wght@500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <meta name="description" content="Aurora Capobianco, computational astrophysicist and PhD candidate at Friedrich Schiller University Jena, working on simulations of magnetic fields in neutron stars.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aurora Capobianco | Projects">
+    <meta property="og:description" content="Aurora Capobianco, computational astrophysicist and PhD candidate at Friedrich Schiller University Jena, working on simulations of magnetic fields in neutron stars.">
+    <meta property="og:image" content="https://aurora-capobianco.github.io/images/me.jpg">
+    <meta property="og:url" content="https://aurora-capobianco.github.io/projects.html">
+    <meta name="twitter:card" content="summary">
     <script src="https://kit.fontawesome.com/335e0c8686.js" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -17,7 +30,8 @@
             <img src="images/background_stars.JPG" alt="Stars" class="background-image">
             <div class="profile-info">
                 <div class="fade-in-image">
-                    <img src="images/aurora-capobianco-high-resolution-logo-white-transparent.png" alt="Aurora Capobianco" class="logo">
+                    <img src="images/logo-name.png" alt="Aurora Capobianco" class="logo">
+                    <p class="logo-subtitle">Computational Astrophysicist</p>
                 </div>
             </div>
         </div>
@@ -25,7 +39,8 @@
             <img src="images/background_stars.JPG" alt="Stars" class="background-image" style="height: 100px">
             <div class="profile-info">
                 <div class="fade-in-image">
-                    <img src="images/aurora-capobianco-high-resolution-logo-white-transparent.png" alt="Aurora Capobianco" class="logo" style="height: 80px">
+                    <img src="images/logo-name.png" alt="Aurora Capobianco" class="logo" style="height: 66px">
+                    <p class="logo-subtitle small">Computational Astrophysicist</p>
                 </div>
             </div>
         </div>
@@ -46,7 +61,7 @@
         <ul class="main-nav" id="js-menu">
             <li><a href="home.html">Home</a></li>
             <li><a href="news.html">News</a></li>
-            <li><a href="projects.html">Projects</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
             <li><a href="outreach.html">Outreach</a></li>
             <li><a href="publications.html">Publications</a></li>
 	    <li><a href="teaching.html">Teaching</a></li>
@@ -60,7 +75,7 @@
     
     <main style="width: 100%">
         <section class="projects">
-            <h3>Ongoing Projects</h3>
+            <h3 class="page-title">Ongoing Projects</h3>
 	    <hr>
             <article>
                 <h4><b>The Magnetic Field Dynamics in Neutron Stars - Merlin</b></h4>
@@ -87,7 +102,7 @@
             </article>
             <hr>
 	    <br>
-            <h3>Past Projects</h3>
+            <h3 class="page-title">Past Projects</h3>
             <article>
                 <h4><b>Dust Destruction Induced by Supernova Blast Wave - Superpig</b></h4>
                 <p><i class="fa-regular fa-calendar"></i>&nbspSept 2023 - 2025</p>
@@ -130,10 +145,12 @@
                         <img src="images/nordita.png" alt="Nordita logo" style="width:100%; height:auto; margin-left: 10px;">
                     </div>
                 </div>
-		<embed class="d-none d-md-block" src="docs/Master_Thesis_AC.pdf" width="720" height="350" type="application/pdf" style="margin: 20px; align-items=center">
-                <div class="d-md-none" style="margin: 20px; text-align: center;">
-                    <p>View the PDF:</p>
-                    <a href="docs/Master_Thesis_AC.pdf" class="btn btn-primary" style="background-color: blue">Download PDF</a>
+		<div class="thesis-preview">
+                    <a href="docs/Master_Thesis_AC.pdf" target="_blank"><img src="images/thesis_cover.jpg" alt="First page of the Master's thesis"></a>
+                    <div>
+                        <p><b>Master's thesis</b><br>Supernova-induced processing of interstellar dust in a turbulent, magnetized and high-density ISM</p>
+                        <a href="docs/Master_Thesis_AC.pdf" class="btn-accent" target="_blank">Read the thesis (PDF)</a>
+                    </div>
                 </div>
             </article>
             
@@ -143,17 +160,12 @@
     </div>
     <footer>
 	    <div>
-		    <p id="l">&nbsp Latest update: </p>
-		    <p id="demo"> </p>
+		    <p>Last updated: December 2026</p>
 	    </div>
             <div>
-		<p id="r"> Copyright © 2026 Aurora Capobianco</p>
+		<p>&copy; 2026 Aurora Capobianco</p>
 	    </div>
     </footer>
-	<script>
-		let text = document.lastModified;
-		document.getElementById("demo").innerHTML = text;
-	</script>
 </div>
 </body>
 </html>

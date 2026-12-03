@@ -6,6 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aurora Capobianco - Astrophysicist</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Alegreya+SC:wght@500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <meta name="description" content="Aurora Capobianco, computational astrophysicist and PhD candidate at Friedrich Schiller University Jena, working on simulations of magnetic fields in neutron stars.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aurora Capobianco | Publications">
+    <meta property="og:description" content="Aurora Capobianco, computational astrophysicist and PhD candidate at Friedrich Schiller University Jena, working on simulations of magnetic fields in neutron stars.">
+    <meta property="og:image" content="https://aurora-capobianco.github.io/images/me.jpg">
+    <meta property="og:url" content="https://aurora-capobianco.github.io/publications.html">
+    <meta name="twitter:card" content="summary">
 </head>
 <body>
 <div id="page-container">
@@ -16,7 +29,8 @@
             <img src="images/background_stars.JPG" alt="Stars" class="background-image">
             <div class="profile-info">
                 <div class="fade-in-image">
-                    <img src="images/aurora-capobianco-high-resolution-logo-white-transparent.png" alt="Aurora Capobianco" class="logo">
+                    <img src="images/logo-name.png" alt="Aurora Capobianco" class="logo">
+                    <p class="logo-subtitle">Computational Astrophysicist</p>
                 </div>
             </div>
         </div>
@@ -24,7 +38,8 @@
             <img src="images/background_stars.JPG" alt="Stars" class="background-image" style="height: 100px">
             <div class="profile-info">
                 <div class="fade-in-image">
-                    <img src="images/aurora-capobianco-high-resolution-logo-white-transparent.png" alt="Aurora Capobianco" class="logo" style="height: 80px">
+                    <img src="images/logo-name.png" alt="Aurora Capobianco" class="logo" style="height: 66px">
+                    <p class="logo-subtitle small">Computational Astrophysicist</p>
                 </div>
             </div>
         </div>
@@ -47,7 +62,7 @@
             <li><a href="news.html">News</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="outreach.html">Outreach</a></li>
-            <li><a href="publications.html">Publications</a></li>
+            <li><a href="publications.html" class="active" aria-current="page">Publications</a></li>
 	    <li><a href="teaching.html">Teaching</a></li>
         </ul>
     </nav>
@@ -59,35 +74,70 @@
     
     <main style="width: 100%">
         <section class="publications">
-            <h3>Publications</h3>
-	<hr>
-            <article>
-                <h5>Magnetic field dynamics in isolated neutron stars with an external dipole field</h5>
-                <p>
-		  <strong>Authors:</strong> Aurora Capobianco, William Cook, Sebastiano Bernuzzi, Brynmor Haskell, Jacob Fields <br>
-		  <strong>Published:</strong> arXiv preprint (2026)<br>
-		  <strong>Identifier:</strong>
-		  <a href="https://arxiv.org/abs/2605.22921">
-		    arXiv:2605.22921 </a>
-		  <!--Published in Journal name, volume, pages, (2024). DOI: [arXiv:<>]. Link to publication: <a href="">View Article</a>.-->
-		</p>
-            </article>
+            <h3 class="page-title">Publications</h3>
+            <hr>
+            <div class="pub-links">
+                <a href="https://scholar.google.com/citations?user=1iy9IYoAAAAJ" target="_blank"><i class="fa-solid fa-graduation-cap"></i>&nbsp;Google Scholar</a>
+                <a href="https://orcid.org/0009-0009-4644-7864" target="_blank"><i class="fa-brands fa-orcid"></i>&nbsp;ORCID</a>
+            </div>
+
+            <h4 class="section-title">Journal articles and preprints</h4>
+            <ul class="pub-list">
+                <li>
+                    <span class="pub-title">Magnetic field dynamics in isolated neutron stars with an external dipole field</span> <span class="pub-status">Under review</span><br>
+                    <span class="pub-meta"><b>A. Capobianco</b>, W. Cook, S. Bernuzzi, B. Haskell, J. Fields. Submitted to Physical Review D (2026).</span><br>
+                    <a href="https://arxiv.org/abs/2605.22921">arXiv:2605.22921</a>
+                </li>
+            </ul>
+
+            <h4 class="section-title">Theses</h4>
+            <ul class="pub-list">
+                <li>
+                    <span class="pub-title">Supernova-induced processing of interstellar dust in a turbulent, magnetized and high-density ISM</span><br>
+                    <span class="pub-meta">MPhys thesis, University of Bath, research project at Nordita, Stockholm (2024).</span><br>
+                    <a href="docs/Master_Thesis_AC.pdf">PDF</a>
+                </li>
+            </ul>
+
+            <h4 class="section-title">Talks and posters</h4>
+            <ul class="pub-list">
+                <li>
+                    <span class="pub-title">Magnetic field dynamics in isolated neutron stars and their gravitational wave signatures</span><br>
+                    <span class="pub-meta">Talk and poster, GWsNS 2026 CNRS Thematic School, Roscoff (FR), June 2026.</span><br>
+                    <a href="docs/aurora_capobianco_gwsns.pdf">Slides</a> &middot; <a href="docs/poster_gwsns.pdf">Poster</a> &middot; <a href="outreach.html#gwsns2026">More</a>
+                </li>
+                <li>
+                    <span class="pub-title">Flash talk</span><br>
+                    <span class="pub-meta">New Frontiers 2025 in Numerical Relativity, Palma (ES), July 2025.</span><br>
+                    <a href="outreach.html#nfnr2025">More</a>
+                </li>
+                <li>
+                    <span class="pub-title">Magnetic field dynamics in isolated neutron stars: insights from GRMHD simulations</span><br>
+                    <span class="pub-meta">Invited talk, ReFCO 2025 workshop, CAMK Warsaw (PL), May 2025.</span><br>
+                    <a href="docs/ReFCOWarsaw2025.pdf">Slides</a> &middot; <a href="https://events.camk.edu.pl/event/117/contributions/1143/">Abstract</a> &middot; <a href="outreach.html#refco2025">More</a>
+                </li>
+                <li>
+                    <span class="pub-title">Magnetic field dynamics in isolated neutron stars: insights from GRMHD simulations</span><br>
+                    <span class="pub-meta">Talk, DPG Spring Meeting (SMuK) 2025, G&ouml;ttingen (DE), 31 March - 4 April 2025.</span><br>
+                    <a href="docs/DPGGottingen2025.pdf">Slides</a> &middot; <a href="https://www.dpg-verhandlungen.de/year/2025/conference/goettingen/part/gr/session/2/contribution/2">Abstract</a> &middot; <a href="outreach.html#dpg2025">More</a>
+                </li>
+                <li>
+                    <span class="pub-title">Supernova-induced processing of cosmic dust</span><br>
+                    <span class="pub-meta">Talk, MPhys Placements and Projects Conference, University of Bath (UK), January 2024.</span><br>
+                    <a href="docs/MPhys_Presentation.pdf">Slides</a> &middot; <a href="outreach.html#mphys2024">More</a>
+                </li>
+            </ul>
         </section>
     </main>
     </div>
         <footer>
 	    <div>
-		    <p id="l">&nbsp Latest update: </p>
-		    <p id="demo"> </p>
+		    <p>Last updated: December 2026</p>
 	    </div>
             <div>
-		<p id="r"> Copyright © 2026 Aurora Capobianco</p>
+		<p>&copy; 2026 Aurora Capobianco</p>
 	    </div>
     </footer>
-	<script>
-		let text = document.lastModified;
-		document.getElementById("demo").innerHTML = text;
-	</script>
 </div>
 </body>
 </html>
