@@ -286,3 +286,58 @@ main a.btn-accent:hover {
     aspect-ratio: 5 / 3;
     object-fit: cover;
 }
+
+/* Home: photo and contact list, tidy and centred in the left column */
+.intro_container {
+    align-items: start;
+}
+.intro_container .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1.5rem;
+}
+.intro_container .left .profile-image,
+section.d-md-none .profile-image {
+    margin: 0 auto 1rem auto;
+    display: block;
+}
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    width: max-content;
+    max-width: 100%;
+    font-size: 0.95rem;
+}
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.35rem 0;
+    white-space: nowrap;
+}
+.contact-list i {
+    color: var(--accent);
+    width: 1.2em;
+    text-align: center;
+}
+main .contact-list a,
+main .contact-list a:link,
+main .contact-list a:visited {
+    color: #222;
+}
+main .contact-list a:hover {
+    color: var(--accent);
+}
+
+/* Outreach: location links look like the plain text, map on click */
+main .event-date a,
+main .event-date a:link,
+main .event-date a:visited {
+    color: inherit;
+}
+main .event-date a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
