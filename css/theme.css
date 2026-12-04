@@ -297,6 +297,11 @@ main .event-date a:hover {
     color: var(--accent);
     text-decoration: underline;
 }
+/* the old footer rows are only 8px tall, so the title below covered the link */
+main .event-date a {
+    position: relative;
+    z-index: 2;
+}
 
 /* Home: icons and text aligned; photo centred above them (colours unchanged) */
 .contact-links {
@@ -331,4 +336,37 @@ main .event-date a:hover {
 section.d-md-none > .profile-image {
     display: block;
     margin: 0 auto 1rem auto;
+}
+
+/* Outreach buttons (School, Programme, Presentation...): soft purple pills */
+.event-tags ul {
+    gap: 0.5rem;
+}
+.event-tags li + li {
+    margin-left: 0 !important;
+}
+main .event-tags a,
+main .event-tags a:link,
+main .event-tags a:visited {
+    display: inline-block;
+    font-family: var(--ui-font);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #6b21a8 !important;
+    background-color: #f3e8ff;
+    border: none !important;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem !important;
+    line-height: 1.2;
+    height: auto;
+    width: auto;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+}
+main .event-tags a:hover {
+    background-color: #e9d5ff;
+    color: #581c87 !important;
+    text-decoration: none;
 }
