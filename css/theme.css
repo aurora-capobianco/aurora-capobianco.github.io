@@ -227,11 +227,39 @@ main a.btn-accent:hover {
     .news-grid { grid-template-columns: 1fr; }
 }
 .news-card {
+    position: relative;
+}
+.news-card-inner {
     display: flex;
     flex-direction: column;
+    height: 100%;
     background-color: #f3f5f8;
     border-top: 4px solid var(--accent);
     overflow: hidden;
+}
+/* Desktop: the text is hidden in the grid and shown in a larger tile on hover */
+.news-hover .news-teaser {
+    display: none;
+}
+.news-hover .news-card.open .news-card-inner {
+    position: absolute;
+    top: -12px;
+    left: -16px;
+    right: -16px;
+    height: auto;
+    z-index: 20;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+    animation: news-pop 0.18s ease-out;
+}
+.news-hover .news-card.open .news-teaser {
+    display: block;
+}
+.news-hover .news-card.open .news-title {
+    font-size: 1.1rem;
+}
+@keyframes news-pop {
+    from { transform: scale(0.94); opacity: 0.6; }
+    to { transform: scale(1); opacity: 1; }
 }
 .news-card-body {
     padding: 0.8rem 0.9rem 0.9rem 0.9rem;
