@@ -199,6 +199,24 @@ main a.btn-accent:hover {
     color: var(--muted);
     font-size: 0.95rem;
 }
+.pub-abstract {
+    margin-top: 0.35rem;
+}
+.pub-abstract summary {
+    font-family: var(--ui-font);
+    font-size: 0.9rem;
+    color: var(--accent);
+    cursor: pointer;
+}
+.pub-abstract p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: justify;
+    margin: 0.4rem 0 0 0;
+    padding: 0.6rem 0.9rem;
+    background-color: #f3f5f8;
+    border-left: 3px solid var(--accent);
+}
 .pub-status {
     display: inline-block;
     font-family: var(--ui-font);
