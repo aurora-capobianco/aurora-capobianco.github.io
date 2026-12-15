@@ -416,3 +416,15 @@ main .event-tags a:hover {
     color: #581c87 !important;
     text-decoration: none;
 }
+
+/* Phone layout fixes (desktop unchanged) */
+@media (max-width: 767px) {
+    /* Projects: text uses the full width instead of half a column */
+    .sp_container { grid-template-columns: 1fr; }
+    .sp_image.d-block { width: 100%; text-align: center; }
+    .sp_image.d-block img { max-width: 260px !important; margin-left: 0 !important; }
+    /* Conferences: keep photo proportions (no stretching) */
+    .figures img { height: auto !important; width: 100% !important; max-width: 100% !important; }
+    .figures { margin-left: 0 !important; }
+    .figscaption { margin-left: 0 !important; text-align: center; }
+}
